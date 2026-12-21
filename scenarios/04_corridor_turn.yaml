@@ -1,0 +1,25 @@
+# L-shaped corridor, 1.0 m wide. A long robot (0.9 x 0.4 m) has to rotate
+# by 90 deg in the corner. Tests the orientation dimension of the C-space.
+name: 04_corridor_turn
+description: L-shaped 1.0 m corridor - long robot must turn in the corner
+
+map:
+  width: 8.0
+  height: 8.0
+  resolution: 0.05
+  border: true
+  obstacles:
+    - {type: rect, x: 0.0, y: 0.0, w: 8.0, h: 8.0}     # everything solid ...
+  free_areas:                                          # ... then carve the corridor
+    - {type: rect, x: 0.3, y: 0.5, w: 6.0, h: 1.0}     # horizontal leg
+    - {type: rect, x: 5.3, y: 0.5, w: 1.0, h: 7.0}     # vertical leg
+
+robot:
+  length: 0.9
+  width: 0.4
+
+start: {x: 1.0, y: 1.0, theta_deg: 0}
+goal:  {x: 5.8, y: 6.8, theta_deg: 90}
+
+planner:
+  rho0: 0.4            # narrow corridor -> smaller influence distance

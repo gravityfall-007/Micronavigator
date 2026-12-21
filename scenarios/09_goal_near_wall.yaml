@@ -1,0 +1,26 @@
+# GNRON problem ("Goal Non-Reachable with Obstacles Nearby", Ge & Cui 2000):
+# the goal lies close to a wall, so the repulsive potential of the wall moves
+# the minimum of U away from the goal. Gradient based methods stop short of
+# the goal; the navigation function (no repulsive term in the minimum) reaches it.
+# Demo: lower planner.k_rep or planner.rho0 and the gradient method succeeds.
+name: 09_goal_near_wall
+description: Goal 0.45 m from a wall - repulsion shifts the potential minimum (GNRON)
+
+map:
+  width: 10.0
+  height: 8.0
+  resolution: 0.1
+  border: true
+  obstacles:
+    - {type: rect, x: 3.0, y: 6.2, w: 4.0, h: 0.2}    # wall above the goal
+
+robot:
+  length: 0.6
+  width: 0.4
+
+start: {x: 5.0, y: 1.5, theta_deg: 0}
+goal:  {x: 5.0, y: 5.6, theta_deg: 0}
+
+planner:
+  rho0: 1.0
+  goal_tolerance: 0.1

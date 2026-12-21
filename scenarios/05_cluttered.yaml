@@ -1,0 +1,20 @@
+# Many random boxes (reproducible through the seed). Change the seed or n
+# to create a new cluttered environment.
+name: 05_cluttered
+description: Cluttered room with 35 random boxes (seeded)
+
+map:
+  width: 10.0
+  height: 8.0
+  resolution: 0.1
+  border: true
+  obstacles:
+    - {type: random_boxes, n: 35, min_size: 0.3, max_size: 0.9, seed: 7,
+       area: [1.5, 0.5, 8.5, 7.5]}
+
+robot:
+  length: 0.5
+  width: 0.35
+
+start: {x: 0.8, y: 0.8, theta_deg: 0}
+goal:  {x: 9.2, y: 7.2, theta_deg: null}

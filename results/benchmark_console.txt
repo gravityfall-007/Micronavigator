@@ -1,0 +1,45 @@
+01_open_field        gradient             OK   len= 11.05 m  expanded=     97  minima=   0  t=   10.4 ms  
+01_open_field        random_escape        OK   len= 11.05 m  expanded=     97  minima=   0  t=   10.1 ms  
+01_open_field        best_first           OK   len= 11.09 m  expanded=     97  minima=   0  t=   10.4 ms  
+01_open_field        navigation_function  OK   len= 11.28 m  expanded=  90433  minima=   0  t=   30.4 ms  
+02_u_trap            gradient             FAIL len=  4.20 m  expanded=     43  minima=   1  t=    9.6 ms  stuck in a local minimum of the potential
+02_u_trap            random_escape        OK   len= 19.09 m  expanded=    632  minima=   1  t=   11.9 ms  
+02_u_trap            best_first           OK   len= 13.53 m  expanded=   8280  minima=  28  t=   67.5 ms  
+02_u_trap            navigation_function  OK   len=  9.42 m  expanded= 105440  minima=   0  t=   33.0 ms  
+03_narrow_door       gradient             FAIL len=  2.48 m  expanded=     38  minima=   1  t=   45.1 ms  stuck in a local minimum of the potential
+03_narrow_door       random_escape        FAIL len=  5.38 m  expanded=  10545  minima=   2  t=   84.7 ms  local minimum, escape limit (60) reached
+03_narrow_door       best_first           OK   len=  6.60 m  expanded= 101302  minima=  14  t=  832.8 ms  
+03_narrow_door       navigation_function  OK   len=  6.05 m  expanded= 224928  minima=   0  t=  107.1 ms  
+04_corridor_turn     gradient             FAIL len=  4.85 m  expanded=    103  minima=   1  t=   32.8 ms  stuck in a local minimum of the potential
+04_corridor_turn     random_escape        OK   len= 10.79 m  expanded=    297  minima=   1  t=   33.6 ms  
+04_corridor_turn     best_first           OK   len= 10.19 m  expanded=    212  minima=   2  t=   34.0 ms  
+04_corridor_turn     navigation_function  OK   len= 10.17 m  expanded=  14278  minima=   0  t=   38.3 ms  
+05_cluttered         gradient             FAIL len=  2.90 m  expanded=     25  minima=   1  t=    9.1 ms  stuck in a local minimum of the potential
+05_cluttered         random_escape        OK   len= 33.46 m  expanded=   2506  minima=   4  t=   18.4 ms  
+05_cluttered         best_first           OK   len= 17.81 m  expanded=  23699  minima= 197  t=  184.1 ms  
+05_cluttered         navigation_function  OK   len= 14.34 m  expanded=  60057  minima=   0  t=   22.2 ms  
+06_maze              gradient             FAIL len=  4.80 m  expanded=     25  minima=   1  t=    2.6 ms  stuck in a local minimum of the potential
+06_maze              random_escape        OK   len= 39.70 m  expanded=   2807  minima=   6  t=   10.5 ms  
+06_maze              best_first           OK   len= 21.77 m  expanded=   1090  minima= 140  t=    6.6 ms  
+06_maze              navigation_function  OK   len= 21.19 m  expanded=   3450  minima=   0  t=    3.4 ms  
+07_parking_slot      gradient             FAIL len=  3.77 m  expanded=     61  minima=   1  t=   46.3 ms  stuck in a local minimum of the potential
+07_parking_slot      random_escape        OK   len= 13.96 m  expanded=   3996  minima=   2  t=   61.3 ms  
+07_parking_slot      best_first           OK   len=  5.56 m  expanded=  66406  minima=  14  t=  580.7 ms  
+07_parking_slot      navigation_function  OK   len=  5.21 m  expanded= 157026  minima=   0  t=   85.8 ms  
+08_no_path           gradient             FAIL len=  3.70 m  expanded=     38  minima=   1  t=    9.7 ms  stuck in a local minimum of the potential
+08_no_path           random_escape        FAIL len= 16.89 m  expanded=   7148  minima=   2  t=   36.4 ms  local minimum, escape limit (60) reached
+08_no_path           best_first           FAIL len=  0.00 m  expanded=  66954  minima=  24  t=  494.8 ms  no path: start and goal are not connected in the C-space
+08_no_path           navigation_function  FAIL len=  0.00 m  expanded=  38750  minima=   0  t=   21.6 ms  no path: start and goal are not connected in the C-space
+09_goal_near_wall    gradient             FAIL len=  3.70 m  expanded=     38  minima=   1  t=    9.5 ms  stuck in a local minimum of the potential
+09_goal_near_wall    random_escape        OK   len=  9.25 m  expanded=    998  minima=   1  t=   13.2 ms  
+09_goal_near_wall    best_first           OK   len=  4.04 m  expanded=   1610  minima=   6  t=   20.6 ms  
+09_goal_near_wall    navigation_function  OK   len=  4.00 m  expanded= 109972  minima=   0  t=   35.2 ms  
+
+| Method | Success | Mean time [ms] | Mean path [m] (successes) | Mean efficiency | Mean expanded |
+|---|---:|---:|---:|---:|---:|
+| gradient | 1/9 | 19 | 11.05 | 0.85 | 52 |
+| random_escape | 7/9 | 31 | 19.61 | 0.46 | 3225 |
+| best_first | 8/9 | 248 | 11.33 | 0.72 | 29961 |
+| navigation_function | 8/9 | 42 | 10.21 | 0.79 | 89370 |
+
+results written to /Users/krishna/Projects/Robotics/Micronavigator/results

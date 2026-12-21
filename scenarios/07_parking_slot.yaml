@@ -1,0 +1,26 @@
+# Park in a 1.0 m slot between parked boxes with a FIXED goal orientation
+# (90 deg, i.e. perpendicular to the row). Tests the goal orientation term.
+name: 07_parking_slot
+description: Enter a parking slot with fixed final orientation (90 deg)
+
+map:
+  width: 8.0
+  height: 6.0
+  resolution: 0.05
+  border: true
+  obstacles:
+    - {type: rect, x: 0.5, y: 4.3, w: 1.2, h: 1.6}
+    - {type: rect, x: 2.0, y: 4.3, w: 1.5, h: 1.6}
+    - {type: rect, x: 4.5, y: 4.3, w: 1.4, h: 1.6}   # slot between x = 3.5 and 4.5
+    - {type: rect, x: 6.2, y: 4.3, w: 1.3, h: 1.6}
+    - {type: circle, x: 4.0, y: 2.0, r: 0.4}         # pillar in front of the slot
+
+robot:
+  length: 0.8
+  width: 0.5
+
+start: {x: 1.0, y: 1.2, theta_deg: 0}
+goal:  {x: 4.0, y: 5.0, theta_deg: 90}
+
+planner:
+  goal_tolerance: 0.1

@@ -1,0 +1,23 @@
+# Easy reference scenario: a few scattered obstacles, no traps.
+# All four methods should succeed; good for comparing path quality and speed.
+name: 01_open_field
+description: Open room with a few scattered obstacles (reference case)
+
+map:
+  width: 10.0          # [m]
+  height: 8.0          # [m]
+  resolution: 0.1      # [m / cell]
+  border: true         # walls around the map
+  obstacles:
+    - {type: rect,   x: 2.5, y: 2.0, w: 1.0, h: 1.0}
+    - {type: circle, x: 5.0, y: 5.0, r: 0.7}
+    - {type: rect,   x: 6.5, y: 1.5, w: 0.6, h: 2.5}
+    - {type: circle, x: 1.8, y: 5.5, r: 0.5}
+    - {type: polygon, points: [[7.0, 4.2], [8.5, 4.7], [7.8, 5.5]]}
+
+robot:
+  length: 0.6
+  width: 0.4
+
+start: {x: 1.0, y: 1.0, theta_deg: 0}
+goal:  {x: 8.6, y: 6.6, theta_deg: null}   # null = orientation at the goal is free

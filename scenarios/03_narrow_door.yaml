@@ -1,0 +1,22 @@
+# A wall with a narrow door. The robot (0.8 x 0.4 m) only fits through the
+# 0.7 m door lengthwise, so it has to turn from 90 deg to ~0 deg first.
+# Demo: increase robot.width to 0.6 -> no path any more (the planner keeps a
+# conservative margin: half a cell + the sweep of the 10 deg orientation bin).
+name: 03_narrow_door
+description: Wall with a 0.7 m door - the robot has to rotate to pass
+
+map:
+  width: 8.0
+  height: 6.0
+  resolution: 0.05
+  border: true
+  obstacles:
+    - {type: rect, x: 3.9, y: 0.0, w: 0.2, h: 2.65}   # wall below the door
+    - {type: rect, x: 3.9, y: 3.35, w: 0.2, h: 2.65}  # wall above the door  (door: y 2.65 .. 3.35)
+
+robot:
+  length: 0.8
+  width: 0.4
+
+start: {x: 1.5, y: 1.5, theta_deg: 90}
+goal:  {x: 6.5, y: 4.5, theta_deg: 90}

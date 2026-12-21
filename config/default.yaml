@@ -1,0 +1,42 @@
+# ---------------------------------------------------------------------------
+# Micronavigator - default parameters
+#
+# Every scenario file (scenarios/*.yaml) is merged on top of this file, and
+# command-line overrides (--set key=value) are merged on top of the scenario.
+# So: default.yaml  <  scenario.yaml  <  --set / GUI sliders
+# ---------------------------------------------------------------------------
+
+robot:
+  length: 0.60          # [m] extent along the robot heading (x axis of the robot)
+  width: 0.40           # [m] extent perpendicular to the heading
+  safety_margin: 0.00   # [m] extra inflation of the rectangle on every side
+
+planner:
+  # gradient            : pure steepest descent (Khatib). Stops in local minima.
+  # random_escape       : steepest descent + random walks out of local minima
+  #                       (Randomized Path Planner, Barraquand & Latombe).
+  # best_first          : best-first search on the potential ("filling the well").
+  # navigation_function : numerical navigation function NF1 (wavefront/Dijkstra)
+  #                       -> potential without local minima.
+  method: best_first
+
+  n_theta: 18                   # orientation bins over [0, 180) deg -> 10 deg steps
+  attractive: quadratic         # quadratic: 0.5*k_att*d^2   |  conic: k_att*d
+  k_att: 1.0                    # attractive gain  (xi)
+  k_rep: 1.0                    # repulsive gain   (eta)
+  rho0: 0.8                     # [m] influence distance of the obstacles
+  rotation_weight: 1.0          # cost/potential weight of rotation (x half diagonal)
+  goal_tolerance: 0.15          # [m] goal reached if centre is this close
+  goal_theta_tolerance_deg: 10  # only used when the goal orientation is fixed
+  max_steps: 5000               # gradient descent: max. number of steps
+  max_expansions: 400000        # best-first: max. number of expanded nodes
+  nf_clearance_weight: 2.0      # navigation function: extra cost near obstacles
+  escape:                       # random_escape only
+    max_escapes: 60
+    walk_length: 25
+    seed: 1
+
+visualization:
+  footprint_every: 6            # draw the robot rectangle every n path steps
+  animation_interval_ms: 25
+  potential_clip_percentile: 85 # upper end of the colour scale (percentile of U)

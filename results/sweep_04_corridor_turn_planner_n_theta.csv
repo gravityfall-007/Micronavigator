@@ -1,0 +1,13 @@
+scenario,method,success,failure_reason,robot_length,robot_width,grid_cells,resolution,cspace_free_ratio,straight_line_m,path_length_m,rotation_deg,path_steps,path_efficiency,min_clearance_m,mean_clearance_m,nodes_expanded,local_minima,escapes,time_cspace_ms,time_potential_ms,time_search_ms,time_total_ms
+04_corridor_turn,best_first,False,start pose in collision,0.9,0.4,160x160x1,0.05,0.0058,7.5286,0.0,0.0,0,0.0,0.0,0.0,0,0,0,2.3842,0.1724,0.0,2.5566
+04_corridor_turn,navigation_function,False,start pose in collision,0.9,0.4,160x160x1,0.05,0.0058,7.5286,0.0,0.0,0,0.0,0.0,0.0,0,0,0,2.3842,0.0,0.0,2.3842
+04_corridor_turn,best_first,True,,0.9,0.4,160x160x2,0.05,0.0142,7.5286,10.2828,90.0,205,0.7322,0.05,0.0781,210,2,0,3.9445,0.4431,1.1182,5.5058
+04_corridor_turn,navigation_function,True,,0.9,0.4,160x160x2,0.05,0.0142,7.5286,10.2828,90.0,205,0.7322,0.05,0.0786,728,0,0,3.9445,0.0,1.0955,5.04
+04_corridor_turn,best_first,True,,0.9,0.4,160x160x4,0.05,0.0188,7.5286,10.3121,90.0,207,0.7301,0.1118,0.1761,326,2,0,7.4486,0.4232,1.9688,9.8407
+04_corridor_turn,navigation_function,True,,0.9,0.4,160x160x4,0.05,0.0188,7.5286,10.1657,90.0,202,0.7406,0.1,0.176,1922,0,0,7.4486,0.0,1.4746,8.9232
+04_corridor_turn,best_first,True,,0.9,0.4,160x160x8,0.05,0.0233,7.5286,10.395,90.0,209,0.7243,0.15,0.2249,280,4,0,14.1605,0.6886,1.7531,16.6022
+04_corridor_turn,navigation_function,True,,0.9,0.4,160x160x8,0.05,0.0233,7.5286,10.1657,90.0,204,0.7406,0.15,0.2266,4767,0,0,14.1605,0.0,2.9625,17.123
+04_corridor_turn,best_first,True,,0.9,0.4,160x160x18,0.05,0.031,7.5286,10.195,90.0,210,0.7385,0.25,0.2748,212,2,0,31.2541,1.7602,1.3483,34.3626
+04_corridor_turn,navigation_function,True,,0.9,0.4,160x160x18,0.05,0.031,7.5286,10.1657,90.0,209,0.7406,0.2236,0.2754,14278,0,0,31.2541,0.0,6.7098,37.9639
+04_corridor_turn,best_first,True,,0.9,0.4,160x160x36,0.05,0.0325,7.5286,10.3243,90.0,222,0.7292,0.25,0.3186,244,3,0,61.6756,3.5768,1.5961,66.8485
+04_corridor_turn,navigation_function,True,,0.9,0.4,160x160x36,0.05,0.0325,7.5286,10.1657,90.0,218,0.7406,0.25,0.3199,29993,0,0,61.6756,0.0,14.445,76.1206

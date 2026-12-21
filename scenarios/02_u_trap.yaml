@@ -1,0 +1,22 @@
+# Classic local-minimum trap: a U-shaped obstacle opens towards the robot,
+# the goal lies directly behind it. The attractive force pulls the robot into
+# the U, where attraction and repulsion cancel -> pure gradient descent gets stuck.
+name: 02_u_trap
+description: U-shaped obstacle between start and goal (local minimum)
+
+map:
+  width: 10.0
+  height: 8.0
+  resolution: 0.1
+  border: true
+  obstacles:
+    - {type: rect, x: 4.5, y: 5.3, w: 2.2, h: 0.2}   # upper arm of the U
+    - {type: rect, x: 4.5, y: 2.5, w: 2.2, h: 0.2}   # lower arm of the U
+    - {type: rect, x: 6.5, y: 2.5, w: 0.2, h: 3.0}   # back wall of the U
+
+robot:
+  length: 0.6
+  width: 0.4
+
+start: {x: 1.5, y: 4.0, theta_deg: 0}
+goal:  {x: 8.5, y: 4.0, theta_deg: null}
