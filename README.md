@@ -20,8 +20,7 @@ Intelligent Robotics practical work, **Topic 3: Micronavigator** (THI, Master AI
 - 9 evaluation scenarios, benchmark and parameter sweeps with tables and figures
 - **Live-editable**: GUI sliders, mouse editing of start/goal/obstacles, automatic reload when a scenario file changes
 
-Full documentation: [`docs/Micronavigator_Documentation.md`](docs/Micronavigator_Documentation.md) ·
-Live demo guide: [`docs/DEMO_GUIDE.md`](docs/DEMO_GUIDE.md)
+Full documentation: [`docs/Micronavigator_Documentation.md`](docs/Micronavigator_Documentation.md)
 
 ---
 
@@ -225,7 +224,7 @@ Micronavigator/
 │   └── cli.py                  command line interface
 ├── tests/test_micronav.py      27 tests
 ├── tools/build_docs.py         Markdown -> HTML (for PDF export)
-├── docs/                       documentation, demo guide, figures
+├── docs/                       documentation, figures
 └── results/                    benchmark output
 ```
 

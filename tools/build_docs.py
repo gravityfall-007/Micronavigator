@@ -54,4 +54,5 @@ def build(md_file: Path) -> Path:
 
 if __name__ == "__main__":
     for f in ("Micronavigator_Documentation.md", "DEMO_GUIDE.md"):
-        print("written:", build(DOCS / f))
+        if (DOCS / f).is_file():  # DEMO_GUIDE.md is a private, untracked file
+            print("written:", build(DOCS / f))

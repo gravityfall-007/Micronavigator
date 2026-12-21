@@ -1,5 +1,6 @@
 # Micronavigator: Potential-Field Micro-Navigation for a Rectangular Robot
 
+**Author:** Krishna Kumar Oli  
 **Course:** Intelligent Robotics, practical work, Topic 3 (THI, Master AI, Prof. J. Schweiger)  
 **Language / stack:** Python 3.10+ · NumPy · SciPy · Matplotlib · PyYAML  
 **Package:** `micronav` v1.0.0 (CLI command `micronav`, interactive Matplotlib GUI)  
@@ -125,20 +126,10 @@ Micronavigator/
 ├── scenarios/         # 9 YAML evaluation scenarios
 ├── config/            # default.yaml (all parameters)
 ├── results/           # benchmark & sweep CSV/Markdown + figures
-├── docs/              # full documentation, demo guide, figures
+├── docs/              # full documentation, figures
 ├── tests/             # pytest suite
 └── tools/             # documentation build script
 ```
-
-## Limitations and possible extensions
-
-- **Holonomic model.** Car-like robots would need kinematic constraints, for example
-  Reeds–Shepp curves or hybrid A*.
-- **Grid paths.** Paths are made of 8-connected moves, so path smoothing would give smoother
-  trajectories.
-- **Static map only.** Dynamic obstacles would need re-planning in a loop.
-- **Conservative discretisation.** A finer resolution reduces over-inflation, at higher cost.
-- **Pure-Python search loops.** Numba or a C++ extension could make them 10–100× faster.
 
 ## Further reading
 
@@ -146,4 +137,3 @@ Micronavigator/
   (clone with `git clone https://github.com/gravityfall-007/Micronavigator.git`)
 - Setup and usage: [`README.md`](README.md)
 - Full technical report: [`docs/Micronavigator_Documentation.md`](docs/Micronavigator_Documentation.md)
-- Live demo guide: [`docs/DEMO_GUIDE.md`](docs/DEMO_GUIDE.md)
