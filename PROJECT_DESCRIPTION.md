@@ -1,7 +1,7 @@
 # Micronavigator: Potential-Field Micro-Navigation for a Rectangular Robot
 
 **Author:** Krishna Kumar Oli  
-**Course:** Intelligent Robotics, practical work, Topic 3 (THI, Master AI, Prof. J. Schweiger)  
+**Course:** Intelligent Robotics, practical work, Topic 3 (THI, Master AI, Prof. Dr. Johann Schweiger)  
 **Language / stack:** Python 3.10+ · NumPy · SciPy · Matplotlib · PyYAML  
 **Package:** `micronav` v1.0.0 (CLI command `micronav`, interactive Matplotlib GUI)  
 **Repository:** [https://github.com/gravityfall-007/Micronavigator](https://github.com/gravityfall-007/Micronavigator)

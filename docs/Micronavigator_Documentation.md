@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Course** | Intelligent Robotics, Master AI – Technische Hochschule Ingolstadt |
-| **Lecturer** | Prof. J. Schweiger |
+| **Lecturer** | Prof. Dr. Johann Schweiger |
 | **Author** | *&lt;your name&gt;*, matriculation no. *&lt;…&gt;* |
 | **Date** | *&lt;submission date&gt;* |
 | **Language / tools** | Python 3.13, NumPy, SciPy, Matplotlib, PyYAML, pytest |
@@ -474,7 +474,7 @@ changed live, with the plan updated immediately.
    MIT Press, 2005.
 7. R. Siegwart, I. Nourbakhsh, D. Scaramuzza, *Introduction to Autonomous Mobile Robots*,
    2nd ed. MIT Press, 2011.
-8. Lecture notes *Intelligent Robotics*, Prof. J. Schweiger, THI.
+8. Lecture notes *Intelligent Robotics*, Prof. Dr. Johann Schweiger, THI.
 
 ---
 

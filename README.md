@@ -1,6 +1,6 @@
 # Micronavigator – Potential Field Planner for a Rectangular Robot
 
-Intelligent Robotics practical work, **Topic 3: Micronavigator** (THI, Master AI, Prof. J. Schweiger)
+Intelligent Robotics practical work, **Topic 3: Micronavigator** (THI, Master AI, Prof. Dr. Johann Schweiger)
 
 > A planning system for micro-navigation is to be implemented. Planning is based on a static,
 > simple occupancy grid using the potential field method. The robot has a rectangular shape of
