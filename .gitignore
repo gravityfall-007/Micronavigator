@@ -6,3 +6,5 @@ __pycache__/
 .DS_Store
 results/session_stats_*.csv
 scenarios/*_edited.yaml
+docs/DEMO_GUIDE.md
+docs/DEMO_GUIDE.html

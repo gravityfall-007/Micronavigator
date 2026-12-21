@@ -202,7 +202,7 @@ Micronavigator/
 │   └── cli.py                 command line interface (micronav ...)
 ├── tests/test_micronav.py     27 unit / integration tests
 ├── results/                   benchmark output (CSV, Markdown, figures)
-└── docs/                      this documentation, demo guide, figures
+└── docs/                      this documentation, figures
 ```
 
 ### 4.2 Important design decisions
@@ -389,8 +389,7 @@ reaches the goal for all values.
 
 ## 8. Interactive simulator (live demo)
 
-Start: `micronav gui -s 02_u_trap` (see README). A step-by-step guide with prepared answers is in
-[`DEMO_GUIDE.md`](DEMO_GUIDE.md).
+Start: `micronav gui -s 02_u_trap` (see README).
 
 ```
 ┌───────────────────────────────────────────┬───────────────────────────────────┐
