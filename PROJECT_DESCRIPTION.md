@@ -1,8 +1,9 @@
 # Micronavigator: Potential-Field Micro-Navigation for a Rectangular Robot
 
-**Course:** Intelligent Robotics, practical work, Topic 3 (THI, Master AI, Prof. J. Schweiger)
-**Language / stack:** Python 3.10+ · NumPy · SciPy · Matplotlib · PyYAML
-**Package:** `micronav` v1.0.0 (CLI command `micronav`, interactive Matplotlib GUI)
+**Course:** Intelligent Robotics, practical work, Topic 3 (THI, Master AI, Prof. J. Schweiger)  
+**Language / stack:** Python 3.10+ · NumPy · SciPy · Matplotlib · PyYAML  
+**Package:** `micronav` v1.0.0 (CLI command `micronav`, interactive Matplotlib GUI)  
+**Repository:** [https://github.com/gravityfall-007/Micronavigator](https://github.com/gravityfall-007/Micronavigator)
 
 ![U-trap scenario: gradient descent vs. random escape vs. best-first vs. navigation function](docs/figures/02_u_trap.png)
 
@@ -120,7 +121,7 @@ no path exists.
 
 ```
 Micronavigator/
-├── src/micronav/      # grid, robot, cspace, potential, planner, stats, visualize, gui, cli, benchmark
+├── src/micronav/      # package: grid, robot, C-space, potential, planner, GUI, CLI
 ├── scenarios/         # 9 YAML evaluation scenarios
 ├── config/            # default.yaml (all parameters)
 ├── results/           # benchmark & sweep CSV/Markdown + figures
@@ -141,6 +142,8 @@ Micronavigator/
 
 ## Further reading
 
+- Source code: [https://github.com/gravityfall-007/Micronavigator](https://github.com/gravityfall-007/Micronavigator)
+  (clone with `git clone https://github.com/gravityfall-007/Micronavigator.git`)
 - Setup and usage: [`README.md`](README.md)
 - Full technical report: [`docs/Micronavigator_Documentation.md`](docs/Micronavigator_Documentation.md)
 - Live demo guide: [`docs/DEMO_GUIDE.md`](docs/DEMO_GUIDE.md)
